@@ -1,0 +1,26 @@
+# dependencies
+node_modules/
+
+# build
+dist/
+dist-ssr/
+
+# env — секреты не коммитим
+.env
+.env.local
+.env.*.local
+
+# vercel
+.vercel
+
+# logs
+*.log
+npm-debug.log*
+
+# editor / os
+.vscode/
+.idea/
+.DS_Store
+Thumbs.db
+
+.vercel
